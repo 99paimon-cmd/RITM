@@ -131,3 +131,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 /* RITM 1.33: softer, muted hues for empty weekly marks. */
 .week-overview .plan-mark{--mark-outline:color-mix(in srgb,var(--mark-fill) 85%,#807571)}
 .week-overview .week-plan tbody .plan-mark.planned:not(.completed),.week-overview .week-plan tbody .plan-mark.extra{border-color:var(--mark-outline);color:var(--mark-outline)}
+
+/* Slightly larger settings cog with clearly separated teeth. */
+#ritm-settings svg{width:24px;height:24px;stroke-width:1.55}

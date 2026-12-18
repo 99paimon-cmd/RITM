@@ -134,3 +134,6 @@ button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-vis
 
 /* Slightly larger settings cog with clearly separated teeth. */
 #ritm-settings svg{width:24px;height:24px;stroke-width:1.55}
+
+/* Disable double-tap zoom, retaining normal scrolling and accessible pinch zoom. */
+html,body,button,a,input,select,textarea,dialog{touch-action:manipulation}
